@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Islamic Culture & Ethics - Embrace the Beauty</title>
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600;700&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-green: #15803d;
+            --light-green: #f0fdf4;
+            --gold: #d9a600;
+            --dark-gray: #374151;
+            --white: #ffffff;
+            --text-primary: #1f2937;
+            --text-secondary: #6b7280;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.6;
+            color: var(--text-primary);
+            background-color: var(--white);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, var(--primary-green) 0%, #166534 100%);
+            color: var(--white);
+            padding: 1rem 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header-pattern {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                radial-gradient(circle at 25% 25%, rgba(255,255,255,0.1) 2px, transparent 2px),
+                radial-gradient(circle at 75% 75%, rgba(255,255,255,0.1) 2px, transparent 2px);
+            background-size: 40px 40px;
+            background-position: 0 0, 20px 20px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .logo {
+            font-family: 'Work Sans', sans-serif;
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--gold);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-green) 0%, #166534 100%);
+            color: var(--white);
+            padding: 6rem 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+            background-size: 60px 60px;
+            opacity: 0.1;
+            background-repeat: repeat;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-family: 'Work Sans', sans-serif;
+            font-weight: 700;
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            opacity: 0.95;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--white);
+            padding: 1rem 2rem;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(217, 166, 0, 0.3);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(217, 166, 0, 0.4);
+            background: #b8890a;
+        }
+
+        /* Values Section */
+        .values {
+            padding: 6rem 0;
+            background: var(--light-green);
+        }
+
+        .section-title {
+            font-family: 'Work Sans', sans-serif;
+            font-weight: 700;
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            color: var(--primary-green);
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .value-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .value-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-green), var(--gold));
+        }
+
+        .value-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+        }
+
+        .value-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--primary-green);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            font-size: 2rem;
+            color: var(--white);
+        }
+
+        .value-card h3 {
+            font-family: 'Work Sans', sans-serif;
+            font-weight: 600;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary-green);
+        }
+
+        .value-card p {
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+
+        /* Ethics Section */
+        .ethics {
+            padding: 6rem 0;
+            background: var(--white);
+        }
+
+        .ethics-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .ethics-text h2 {
+            font-family: 'Work Sans', sans-serif;
+            font-weight: 700;
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            color: var(--primary-green);
+        }
+
+        .ethics-text p {
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+
+        .ethics-visual {
+            position: relative;
+            height: 400px;
+            background: linear-gradient(45deg, var(--primary-green), #166534);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .geometric-pattern {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(255,255,255,0.1) 10px, rgba(255,255,255,0.1) 20px),
+                repeating-linear-gradient(-45deg, transparent, transparent 10px, rgba(255,255,255,0.05) 10px, rgba(255,255,255,0.05) 20px);
+        }
+
+        /* Culture Section */
+        .culture {
+            padding: 6rem 0;
+            background: var(--light-green);
+        }
+
+        .culture-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .culture-item {
+            background: var(--white);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .culture-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .culture-image {
+            height: 200px;
+            background: linear-gradient(135deg, var(--primary-green), var(--gold));
+            position: relative;
+            overflow: hidden;
+        }
+
+        .culture-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                radial-gradient(circle at 50% 50%, rgba(255,255,255,0.2) 2px, transparent 2px);
+            background-size: 30px 30px;
+        }
+
+        .culture-content {
+            padding: 1.5rem;
+        }
+
+        .culture-content h3 {
+            font-family: 'Work Sans', sans-serif;
+            font-weight: 600;
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary-green);
+        }
+
+        .culture-content p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark-gray);
+            color: var(--white);
+            padding: 3rem 0 1rem;
+            text-align: center;
+        }
+
+        .footer-content {
+            margin-bottom: 2rem;
+        }
+
+        .footer-content h3 {
+            font-family: 'Work Sans', sans-serif;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--gold);
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-links a {
+            color: var(--white);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--gold);
+        }
+
+        .copyright {
+            border-top: 1px solid #4b5563;
+            padding-top: 1rem;
+            color: #9ca3af;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            .ethics-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .footer-links {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero {
+                padding: 4rem 0;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .values, .ethics, .culture {
+                padding: 4rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-pattern"></div>
+        <nav class="container">
+            <div class="logo">☪ Islamic Heritage</div>
+            <ul class="nav-links">
+                <li><a href="#values">Values</a></li>
+                <li><a href="#ethics">Ethics</a></li>
+                <li><a href="#culture">Culture</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Embrace the Beauty of Islamic Culture</h1>
+                <p>Discover the rich tapestry of ethics, values, and traditions that have guided communities for over 1400 years</p>
+                <a href="#values" class="cta-button">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="values" class="values">
+        <div class="container">
+            <h2 class="section-title">Core Islamic Values</h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">☪</div>
+                    <h3>Tawhid (Unity)</h3>
+                    <p>The fundamental belief in the oneness of Allah, which forms the foundation of Islamic faith and guides all aspects of life.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">🤝</div>
+                    <h3>Compassion</h3>
+                    <p>Showing mercy and kindness to all creation, reflecting the compassionate nature of Allah in our daily interactions.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">⚖️</div>
+                    <h3>Justice</h3>
+                    <p>Upholding fairness and equity in all dealings, ensuring that rights are protected and wrongs are addressed.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">🕊️</div>
+                    <h3>Peace</h3>
+                    <p>Striving for harmony within oneself, with others, and with the environment, as Islam means "peace" and "submission".</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">📚</div>
+                    <h3>Knowledge</h3>
+                    <p>Pursuing learning and wisdom throughout life, as the first revelation emphasized the importance of reading and knowledge.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">🤲</div>
+                    <h3>Charity</h3>
+                    <p>Giving to those in need and supporting the community, reflecting the principle of social responsibility and care.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="ethics" class="ethics">
+        <div class="container">
+            <div class="ethics-content">
+                <div class="ethics-text">
+                    <h2>Islamic Ethics & Morality</h2>
+                    <p>Islamic ethics, known as Akhlaq, encompasses the moral principles that guide Muslim behavior. These timeless teachings emphasize character development, social responsibility, and spiritual growth.</p>
+                    <p>The Prophet Muhammad (peace be upon him) said: "I was sent to perfect good character." This highlights the central role of ethics in Islamic teachings, focusing on honesty, integrity, humility, and respect for all creation.</p>
+                    <p>Islamic ethics promote a balanced approach to life, encouraging both spiritual devotion and active participation in society, always with the goal of creating a just and compassionate world.</p>
+                </div>
+                <div class="ethics-visual">
+                    <div class="geometric-pattern"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="culture" class="culture">
+        <div class="container">
+            <h2 class="section-title">Rich Cultural Heritage</h2>
+            <div class="culture-grid">
+                <div class="culture-item">
+                    <div class="culture-image"></div>
+                    <div class="culture-content">
+                        <h3>Islamic Architecture</h3>
+                        <p>From the intricate geometric patterns of the Alhambra to the soaring minarets of mosques, Islamic architecture reflects divine beauty and mathematical precision.</p>
+                    </div>
+                </div>
+                <div class="culture-item">
+                    <div class="culture-image"></div>
+                    <div class="culture-content">
+                        <h3>Arabic Calligraphy</h3>
+                        <p>The art of beautiful writing that transforms the sacred text into visual poetry, representing the divine word through elegant and flowing scripts.</p>
+                    </div>
+                </div>
+                <div class="culture-item">
+                    <div class="culture-image"></div>
+                    <div class="culture-content">
+                        <h3>Islamic Philosophy</h3>
+                        <p>Centuries of scholarly tradition that contributed to mathematics, medicine, astronomy, and philosophy, enriching human knowledge.</p>
+                    </div>
+                </div>
+                <div class="culture-item">
+                    <div class="culture-image"></div>
+                    <div class="culture-content">
+                        <h3>Community & Family</h3>
+                        <p>Strong emphasis on family bonds, community support, and social cohesion that creates networks of care and mutual assistance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <h3>Connect & Learn More</h3>
+                <p>Explore the beauty and wisdom of Islamic culture, ethics, and values</p>
+            </div>
+            <div class="footer-links">
+                <a href="#values">Values</a>
+                <a href="#ethics">Ethics</a>
+                <a href="#culture">Culture</a>
+                <a href="#about">About</a>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Islamic Heritage. Created with respect and reverence for Islamic culture and traditions.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
